@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hold My Beer: Pong — Pre-Alpha Install</title>
+<meta name="description" content="How to install the Hold My Beer: Pong pre-alpha on your Meta Quest.">
+<style>
+  :root {
+    --bg: #fbf7f0;
+    --card: #ffffff;
+    --ink: #1a1614;
+    --muted: #6b625c;
+    --line: #e6ddd1;
+    --accent: #c8541e;
+    --accent-soft: #fdefe6;
+    --ok: #2f7d4f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141210;
+      --card: #1e1b19;
+      --ink: #f2ece5;
+      --muted: #a2978f;
+      --line: #322d29;
+      --accent: #ff8a4c;
+      --accent-soft: #2a1c14;
+      --ok: #6fcf97;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 32px 20px 80px; }
+
+  header { text-align: center; padding: 24px 0 8px; }
+  .kicker {
+    display: inline-block;
+    font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--accent); background: var(--accent-soft);
+    padding: 6px 12px; border-radius: 999px;
+  }
+  h1 { font-size: clamp(30px, 7vw, 44px); line-height: 1.1; margin: 16px 0 8px; letter-spacing: -.02em; }
+  .sub { color: var(--muted); margin: 0; }
+  .version { margin-top: 14px; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .version code { background: var(--card); border: 1px solid var(--line); padding: 2px 7px; border-radius: 5px; }
+
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin: 44px 0 14px; }
+
+  .callout {
+    background: var(--accent-soft);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 10px 10px 0;
+    padding: 16px 18px;
+    margin: 28px 0;
+  }
+  .callout strong { display: block; margin-bottom: 4px; }
+
+  ol.steps { list-style: none; counter-reset: s; margin: 0; padding: 0; }
+  ol.steps > li {
+    counter-increment: s;
+    position: relative;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px 20px 20px 62px;
+    margin-bottom: 14px;
+  }
+  ol.steps > li::before {
+    content: counter(s);
+    position: absolute; left: 18px; top: 19px;
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--accent); color: #fff;
+    font-size: 14px; font-weight: 700;
+    display: grid; place-items: center;
+  }
+  ol.steps h3 { margin: 0 0 6px; font-size: 18px; }
+  ol.steps p { margin: 0; color: var(--muted); }
+  ol.steps p + p { margin-top: 10px; }
+
+  details {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-bottom: 10px;
+  }
+  details summary { cursor: pointer; font-weight: 600; }
+  details p { color: var(--muted); margin: 10px 0 0; }
+
+  .no-sidequest {
+    text-align: center; margin: 32px 0;
+    color: var(--ok); font-weight: 600;
+  }
+
+  footer { margin-top: 56px; text-align: center; color: var(--muted); font-size: 14px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="kicker">Pre-Alpha</span>
+    <h1>Hold My Beer: Pong</h1>
+    <p class="sub">Thanks for testing. This takes about two minutes.</p>
+    <p class="version" id="version"></p>
+  </header>
+
+  <p class="no-sidequest">No SideQuest. No developer mode. No cable.</p>
+
+  <div class="callout">
+    <strong>Use the right email.</strong>
+    Give me the email address on the Meta account you actually sign into your headset
+    with. If you send a different one, the game will not show up — this is the single
+    most common thing that goes wrong.
+  </div>
+
+  <h2>Getting it on your headset</h2>
+
+  <ol class="steps">
+    <li>
+      <h3>Send me your Meta account email</h3>
+      <p>Text or message it to me. I'll add you to the test list.</p>
+    </li>
+    <li>
+      <h3>Accept the invite</h3>
+      <p>You'll get an email from Meta inviting you to test <em>Hold My Beer: Pong</em>.
+         Open it and accept. You can do this on your phone or computer.</p>
+    </li>
+    <li>
+      <h3>Put your headset on</h3>
+      <p>Open the <strong>Library</strong> (the grid icon in your toolbar), then find
+         <strong>Hold My Beer: Pong</strong>. It'll be in your app list like anything
+         else you own.</p>
+      <p>Hit <strong>Install</strong>, wait for the download, and launch it.</p>
+    </li>
+  </ol>
+
+  <h2>If something goes wrong</h2>
+
+  <details>
+    <summary>I accepted the invite but I don't see the game</summary>
+    <p>Almost always the account mismatch. Check which Meta account your headset is
+       signed into: <em>Settings → Accounts</em> in the headset. If it's a different
+       email than the one you gave me, send me the right one.</p>
+    <p>Otherwise, restart the headset — the library can take a few minutes to refresh.</p>
+  </details>
+
+  <details>
+    <summary>I never got the invite email</summary>
+    <p>Check spam and promotions. The sender is Meta, not me. If it's genuinely not
+       there, message me and I'll re-send it or give you a direct invite link.</p>
+  </details>
+
+  <details>
+    <summary>Which headsets work?</summary>
+    <p>Quest 2, Quest 3, Quest 3S, and Quest Pro. The original Quest 1 is not supported.</p>
+  </details>
+
+  <details>
+    <summary>Do I need to pay for anything?</summary>
+    <p>No. It's free, and it will stay free for testers.</p>
+  </details>
+
+  <details>
+    <summary>It crashed / something is broken</summary>
+    <p>Expected — that's the point of a pre-alpha. Tell me what you were doing when it
+       happened. Screenshots or a video from the headset are gold.</p>
+  </details>
+
+  <footer>
+    <p>Built by Pocket Ship Games. Please break it and tell me how.</p>
+  </footer>
+
+</div>
+
+<script>
+  // version.json is written by the release pipeline on every alpha build.
+  fetch('version.json', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (v) {
+      if (!v) return;
+      document.getElementById('version').innerHTML =
+        'Current build <code>' + v.version + '</code>' +
+        (v.sizeMb ? ' &middot; ' + v.sizeMb + ' MB' : '');
+    })
+    .catch(function () { /* page is useful without it */ });
+</script>
+</body>
+</html>
