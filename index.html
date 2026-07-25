@@ -39,6 +39,17 @@
   .wrap { max-width: 640px; margin: 0 auto; padding: 32px 20px 80px; }
 
   header { text-align: center; padding: 24px 0 8px; }
+  .logo {
+    display: block;
+    width: min(200px, 52vw);
+    height: auto;
+    margin: 0 auto 22px;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgb(0 0 0 / .22);
+  }
+  @media (prefers-color-scheme: dark) {
+    .logo { box-shadow: 0 10px 30px rgb(0 0 0 / .5); }
+  }
   .kicker {
     display: inline-block;
     font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
@@ -106,6 +117,7 @@
 <div class="wrap">
 
   <header>
+    <img class="logo" src="logo.jpg" alt="Hold My Beer Pong" width="512" height="512">
     <span class="kicker">Pre-Alpha</span>
     <h1>Hold My Beer: Pong</h1>
     <p class="sub">Thanks for testing. This takes about two minutes.</p>
