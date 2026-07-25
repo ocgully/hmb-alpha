@@ -1,0 +1,5 @@
+# Tester-only install page. Not for search results.
+# This is a request, not enforcement — well-behaved crawlers honour it, and it does
+# nothing about the public GitHub repo this page is served from.
+User-agent: *
+Disallow: /
